@@ -4,4 +4,4 @@ The pages include Home, About, Projects, and Contact.
 The HTML is sematic and validated.
 The CSS is not responsive.
 There is no Javascript.
-The published website URL is file:///Users/ali/Desktop/GitHub%20Projects/Ali-Portfolio/index.html
+The published website URL is https://ali-boutte.github.io/Ali-Portfolio/
