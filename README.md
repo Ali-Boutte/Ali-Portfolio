@@ -1,4 +1,4 @@
-# Ali's-portfolio
+# my-portfolio
 This is a multi page webpage meant to display my portfolio for potential clients.
 The pages include Home, About, Projects, and Contact.
 The HTML is sematic and validated.
