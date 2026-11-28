@@ -1,8 +1,11 @@
 /* CSS by Ali Boutte */
+
+
+
 /* Color Palette
 off white= #FAFAFA
 white= #FFFFFF
-grey= #E4E4E7
+grey= #424242
 obsidian ink= #09090B
 cobalt blue= #2563EB
 */
@@ -11,4 +14,46 @@ cobalt blue= #2563EB
 body {
     background-color:#09090B;
     color: #FFFFFF;
+    line-height: 1.6;
+    padding: 1rem;
+    margin: 1 rem;
+    border:1px solid #2563EB;
 }
+nav {
+    margin: .5rem;
+    padding: .2rem;
+    border: 1px dotted #2563EB;
+}
+main {
+    margin: .5rem;
+    padding: .5rem;
+}
+header, footer {
+    text-align: center;
+    margin: .5rem;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid #2563EB
+}
+h1 {
+    font: 1em sans-serif;
+    font-family: cursive;
+    font-size: 2em;
+    font-weight: bolder;
+    letter-spacing: 4rem;
+    word-spacing: 4rem;
+    text-align: center;
+    text-shadow:1px 1px 5px #09090B;
+    justify-content: space-evenly;
+}
+h2 {
+    text-shadow:1px 1px 5px #09090B;
+}
+p {
+    line-height: 1.5;
+    letter-spacing: 1px;
+}
+.nav-link {
+    text-decoration: none;
+    text-shadow:1px 1px 5px #09090B;
+}
+
