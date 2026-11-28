@@ -12,11 +12,12 @@ cobalt blue= #2563EB
 
 /* GLOBAL (base) MOBILE FIRST */
 body {
+    font-family: system-ui, -apple-system, sans-serif;
     background-color:#09090B;
-    color: #FFFFFF;
+    color: #2563EB;
     line-height: 1.6;
     padding: 1rem;
-    margin: 1 rem;
+    margin: 1rem;
     border:1px solid #2563EB;
 }
 nav {
@@ -31,29 +32,85 @@ main {
 header, footer {
     text-align: center;
     margin: .5rem;
-    padding: 1.5rem 0;
-    border-bottom: 1px solid #2563EB
+    padding: 1.0rem 0;
+    border-bottom: 1px solid #2563EB;
 }
 h1 {
-    font: 1em sans-serif;
-    font-family: cursive;
+    font-family: fantasy;
     font-size: 2em;
-    font-weight: bolder;
-    letter-spacing: 4rem;
-    word-spacing: 4rem;
+    font-weight: lighter;
+    letter-spacing: .40rem;
+    word-spacing: .25rem;
     text-align: center;
-    text-shadow:1px 1px 5px #09090B;
+    text-shadow:1px 1px 2px #FFFFFF;
+    display: flex;
+    flex-direction: row;
     justify-content: space-evenly;
 }
-h2 {
-    text-shadow:1px 1px 5px #09090B;
+h2, h3 {
+    text-shadow:1px 1px 5px #2563EB;
+    text-align: center;
+}
+h3 {
+    font-weight: 300;
 }
 p {
     line-height: 1.5;
-    letter-spacing: 1px;
+    letter-spacing: 1.5px;
+    text-align: center;
+    color: #FAFAFA;
+}
+nav a, .nav-link {
+    text-transform: uppercase;
+    color: #2563EB;
 }
 .nav-link {
     text-decoration: none;
-    text-shadow:1px 1px 5px #09090B;
+    text-shadow:1px 1px 5px #2563EB;
 }
-
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    list-style: none;
+    padding: 0;
+}
+nav a:hover {
+text-decoration: none;
+}
+.nav-link:hover {
+color:#FFFFFF;
+text-decoration: none;
+}
+blockquote {
+    font-size: 2rem;
+}
+img {
+    display: block;
+    margin: 1rem auto;
+    max-width: 100%;
+    justify-content: center;
+}
+.home-pic {
+    max-width: 100%;
+    width: fit-content;
+    height: auto;
+    display: block;
+    margin: 1rem 0;
+}
+@media (min-width:768px) {
+    body {
+        padding: 2rem;
+    }
+    main {
+        max-width: 820px;
+        margin: 0 auto;
+    }
+    p {
+        max-width: 65ch;
+        margin: 1rem auto;
+    }
+    blockquote {
+        width: fit-content;
+}
+}
