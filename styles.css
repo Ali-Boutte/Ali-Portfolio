@@ -94,13 +94,52 @@ img {
     display: block;
     margin: 1rem 0;
 }
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.cards article {
+  border: 1px solid #2563EB;
+  border-radius: 8px;
+  padding: 1.25rem;
+  background-color: #111115;
+  min-width: 0; /* Prevents the horizontal image gallery from stretching the column wider */
+}
+.cards h3 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+}
+.cards p {
+  text-align: left;
+  letter-spacing: 0.5px;
+  font-size: 0.95rem;
+}
+.cards .gallery {
+  display: flex;
+  gap: 8px;
+}
+.cards .gallery img {
+  flex: 1;
+  min-width: 0;
+  height: 220px;
+  object-fit: contain;
+  scroll-snap-align: start;
+  margin: 0; /* Overrides your global img margin */
+  border-radius: 4px;
+}
 @media (min-width:768px) {
     body {
         padding: 2rem;
     }
     main {
-        max-width: 820px;
+        max-width: 1000px;
         margin: 0 auto;
+    }
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
     }
     p {
         max-width: 65ch;
