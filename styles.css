@@ -24,7 +24,7 @@ body {
 nav {
     margin: 1rem auto;
     max-width: 800px;
-    padding: 1rem;
+    padding: 0.5rem;
     border: 1px dotted #2563EB;
 }
 main {
@@ -116,10 +116,11 @@ nav a, .nav-link {
 }
 .nav-link {
     display: inline-block;
+    white-space: nowrap;
     text-decoration: none;
     text-shadow:0 0 12px rgba(37,99, 235, 0.9);
-    padding: 0.75rem 0.6rem;
-    font-size: 0.85rem;
+    padding: 0.5rem 0.4rem;
+    font-size: 0.72rem;
     background-color: #2563EB;
     color: #fafafa;
     border-radius: 6px;
@@ -127,7 +128,7 @@ nav a, .nav-link {
 nav ul {
     display: flex;
     flex-wrap: nowrap;
-    gap: 0.5rem;
+    gap: 0.25rem;
     flex-direction: row;
     list-style: none;
     padding: 0;
@@ -322,5 +323,15 @@ main section + section{
     }
     .home-pic {
         max-width: 450px;
+    }
+    nav {
+        padding: 1rem;
+    }
+    nav ul {
+        gap: 0.75rem;
+    }
+    .nav-link {
+        padding: 1rem 1.75rem;
+        font-size: 1rem;
     }
 }
